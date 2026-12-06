@@ -22,7 +22,7 @@ There is no required account, advertising, telemetry, analytics, or automatic cl
 
 Download the latest installer from the official [GitHub Releases page](https://github.com/KernFerm/BubblesWordWriter/releases/latest).
 
-1. Download `Bubbles-Word-Writer-Setup-2.6.55.exe`.
+1. Download the Windows setup EXE from the release you want to install.
 2. Open the downloaded installer.
 3. Read and accept the license agreement.
 4. Follow the installation prompts.
@@ -155,7 +155,7 @@ Optional local version history and backup copies can be configured in **File > S
 
 Choose **Help > Check for Updates** to check the official [GitHub Releases page](https://github.com/KernFerm/BubblesWordWriter/releases).
 
-The current public release contains only the Windows installer. When automatic-update metadata is not published, the application displays a friendly message directing you to GitHub Releases. Download and run the newer installer manually; your settings and documents are preserved.
+If the app offers a newer version, follow the on-screen prompts. If it directs you to GitHub Releases, download and run the newer Windows installer. A normal upgrade preserves your settings and saved documents.
 
 ## 🔒 Privacy
 
@@ -250,4 +250,4 @@ The installer displays the End User License Agreement before installation. Third
 
 Made by **bubblesthedev**.
 
-Current version: **2.6.55**
+**Version covered by this guide:** 2.7.2

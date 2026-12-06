@@ -2,6 +2,11 @@
 
 This page summarizes changes that matter to people using Bubbles Word Writer. It intentionally leaves out internal development, security implementation, build-system, and testing details.
 
+## 2.7.2
+
+- Updated the Windows desktop runtime, document editor, and components used for collaboration.
+- Clarified how to update from the app and how to install an update manually.
+
 ## 2.6.55
 
 - Updated the application components used for editing, packaging, updates, file handling, testing, and Windows integration.

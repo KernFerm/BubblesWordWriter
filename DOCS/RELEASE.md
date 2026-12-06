@@ -1,12 +1,11 @@
-# 🎉 Bubbles Word Writer 2.6.55
+# 🎉 Bubbles Word Writer 2.7.2
 
-**Release date:** November 23, 2026  
 **Platform:** Windows 10 and Windows 11, 64-bit  
-**Installer:** `Bubbles-Word-Writer-Setup-2.6.55.exe`
+**Installer filename:** `Bubbles-Word-Writer-Setup-2.7.2.exe`
 
-[⬇️ Download Bubbles Word Writer 2.6.55](https://github.com/KernFerm/BubblesWordWriter/releases/download/V2.6.55/Bubbles-Word-Writer-Setup-2.6.55.exe)
+[⬇️ View published downloads](https://github.com/KernFerm/BubblesWordWriter/releases)
 
-Version `2.6.55` is a Windows release of Bubbles Word Writer: a private, local-first word processor with a familiar old-school desktop workflow. It does not require an account, advertising, telemetry, analytics, or cloud storage.
+Bubbles Word Writer is a private, local-first Windows word processor with a familiar old-school desktop workflow. It does not require an account or cloud storage, and it has no advertising, telemetry, or analytics.
 
 ## 🌟 Release Highlights
 
@@ -23,33 +22,11 @@ Version `2.6.55` is a Windows release of Bubbles Word Writer: a private, local-f
 - Optional self-hosted collaboration and restricted local extensions
 - Editable text support for 88 document, data, configuration, and programming extensions
 
-## 🆕 What Changed In 2.6.55
+## 🆕 What Changed In 2.7.2
 
-### Updated application components
-
-- Refreshed the components used for document editing, Windows integration, updates, file handling, and application packaging.
-- Updated the complete editor family together to preserve formatting and document compatibility.
-- Resolved newly reported dependency security advisories.
-- Retained the equation-rendering version required by the current mathematics editor.
-- Confirmed that current writing, commands, and language resources continue to pass release checks.
-
-### Update experience
-
-- Corrected the GitHub location used by the update checker.
-- Replaced technical update errors with clear messages.
-- Added guidance for releases that require a manual installer download.
-
-### Documentation
-
-- Rebuilt the end-user guide with clearer installation, writing, privacy, recovery, troubleshooting, and uninstall instructions.
-- Documented all 88 file extensions accepted by the application.
-- Updated repository links, version information, installer details, and release guidance.
-
-### Installation
-
-- Updated public version and release information to `2.6.55`.
-- Rebuilt the Windows 64-bit installer.
-- Updated links to the official Bubbles Word Writer repository.
+- Updated the Windows desktop runtime and document editor.
+- Updated the networking component used for optional collaboration.
+- Clarified how to check for updates and install them manually if needed.
 
 ## ✍️ Writing And Editing
 
@@ -99,8 +76,8 @@ Network access occurs only after a user requests a network feature, such as chec
 
 1. Save all open documents.
 2. Close Bubbles Word Writer.
-3. Download the `2.6.55` installer using the button at the top of this page.
-4. Run `Bubbles-Word-Writer-Setup-2.6.55.exe`.
+3. Open GitHub Releases and download `Bubbles-Word-Writer-Setup-2.7.2.exe` once it appears.
+4. Run the installer.
 5. Read and accept the license agreement.
 6. Complete the installation and launch the application.
 
@@ -114,20 +91,11 @@ The application installs for the current Windows user at:
 
 ## 🔄 Update Behavior
 
-The `2.6.55` GitHub release contains only the Windows EXE installer. Automatic downloading requires additional update files that are not included in an installer-only release.
-
-When **Help > Check for Updates** cannot find compatible automatic-update metadata, the application displays a friendly message instead of technical GitHub output. Install future versions by downloading and running their newer installer.
-
-## ✅ Release Checks
-
-- The Windows application and installer were built successfully.
-- Core writing, saving, menus, and language resources passed release checks.
-- The update checker points to the official Bubbles Word Writer repository.
-- The installer checksum is provided below for independent verification.
+Choose **Help > Check for Updates**. If the app offers a newer version, follow its prompts. If automatic downloading is unavailable, download and run the newer installer from GitHub Releases.
 
 ## 🔐 Installer Verification
 
-GitHub displays the published SHA-256 digest beside the `2.6.55` installer asset. Use that release-page digest to verify the downloaded file.
+Use the SHA-256 digest displayed beside the published installer on GitHub Releases to verify your download.
 
 The installer is intentionally not digitally signed. Windows may display a Microsoft Defender SmartScreen warning. Download the installer only from the official `KernFerm/BubblesWordWriter` repository.
 
