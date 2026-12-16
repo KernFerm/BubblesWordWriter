@@ -1,7 +1,7 @@
-# 🎉 Bubbles Word Writer 2.7.2
+# 🎉 Bubbles Word Writer 2.7.10
 
 **Platform:** Windows 10 and Windows 11, 64-bit  
-**Installer filename:** `Bubbles-Word-Writer-Setup-2.7.2.exe`
+**Installer filename:** `Bubbles-Word-Writer-Setup-2.7.10.exe`
 
 [⬇️ View published downloads](https://github.com/KernFerm/BubblesWordWriter/releases)
 
@@ -22,11 +22,10 @@ Bubbles Word Writer is a private, local-first Windows word processor with a fami
 - Optional self-hosted collaboration and restricted local extensions
 - Editable text support for 88 document, data, configuration, and programming extensions
 
-## 🆕 What Changed In 2.7.2
+## 🆕 What Changed In 2.7.10
 
-- Updated the Windows desktop runtime and document editor.
-- Updated the networking component used for optional collaboration.
-- Clarified how to check for updates and install them manually if needed.
+- Updated the Windows runtime and document editor.
+- Fixed a security issue in the Windows installer build tools.
 
 ## ✍️ Writing And Editing
 
@@ -76,7 +75,7 @@ Network access occurs only after a user requests a network feature, such as chec
 
 1. Save all open documents.
 2. Close Bubbles Word Writer.
-3. Open GitHub Releases and download `Bubbles-Word-Writer-Setup-2.7.2.exe` once it appears.
+3. Find version 2.7.10 on GitHub Releases and download `Bubbles-Word-Writer-Setup-2.7.10.exe` when available.
 4. Run the installer.
 5. Read and accept the license agreement.
 6. Complete the installation and launch the application.
