@@ -250,4 +250,4 @@ The installer displays the End User License Agreement before installation. Third
 
 Made by **bubblesthedev**.
 
-**Version covered by this guide:** 2.7.2
+**Version covered by this guide:** 2.7.10
