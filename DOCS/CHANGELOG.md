@@ -2,6 +2,11 @@
 
 This page summarizes changes that matter to people using Bubbles Word Writer. It intentionally leaves out internal development, security implementation, build-system, and testing details.
 
+## 2.7.10
+
+- Updated the Windows runtime and document editor.
+- Fixed a security issue in the Windows installer build tools.
+
 ## 2.7.2
 
 - Updated the Windows desktop runtime, document editor, and components used for collaboration.
